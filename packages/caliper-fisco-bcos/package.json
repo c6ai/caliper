@@ -23,14 +23,14 @@
     },
     "dependencies": {
         "@hyperledger/caliper-core": "0.5.1-unstable",
-        "crypto-js": "^3.1.9-1",
+        "crypto-js": "^4.2.0",
         "ethereumjs-util": "6.1.0",
         "fs-extra": "8.1.0",
         "isarray": "^2.0.4",
         "ora": "^1.2.0",
         "request-promise": "^4.2.1",
         "solc": "^0.4.25",
-        "uuid": "^3.3.2"
+        "uuid": "^14.0.0"
     },
     "devDependencies": {
         "license-check-and-add": "2.3.6"
