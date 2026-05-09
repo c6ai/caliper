@@ -24,7 +24,7 @@
     "dependencies": {
         "@hapi/joi": "^15.1.1",
         "@hyperledger/caliper-core": "0.5.1-unstable",
-        "semver": "7.1.1"
+        "semver": "7.8.0"
     },
     "devDependencies": {
         "chai": "^3.5.0",
